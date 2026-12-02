@@ -5,7 +5,7 @@ export const createFundsSession = defineFunction({
   entry: "./handler.ts",
   // Stripe API call.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
   environment: {
     STRIPE_SECRET_KEY: secret("STRIPE_SECRET_KEY"),

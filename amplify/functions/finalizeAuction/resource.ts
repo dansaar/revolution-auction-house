@@ -3,6 +3,7 @@ import { defineFunction } from "@aws-amplify/backend";
 export const finalizeAuction = defineFunction({
   name: "finalizeAuction",
   entry: "./handler.ts",
+  runtime: 24,
   // Table scan plus SES/SNS per finalized auction; on-demand, so no
   // cron-overlap concern.
   timeoutSeconds: 120,

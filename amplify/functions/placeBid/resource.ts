@@ -4,7 +4,7 @@ import { defineFunction } from "@aws-amplify/backend";
 export const placeBid = defineFunction({
   name: "placeBid",
   entry: "./handler.ts",
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
   // Notifications are awaited before returning (Lambda freezes at return);
   // a heavily-watched lot can take several seconds to fan out.

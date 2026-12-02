@@ -5,6 +5,6 @@ export const reviewBuyerVerification = defineFunction({
   entry: "./handler.ts",
   // SNS notification.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

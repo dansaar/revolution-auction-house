@@ -5,6 +5,6 @@ export const notifyOfferSms = defineFunction({
   entry: "./handler.ts",
   // SES + SNS sends.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

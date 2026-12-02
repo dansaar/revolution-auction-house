@@ -5,6 +5,6 @@ export const manageSellerGroup = defineFunction({
   entry: "./handler.ts",
   // Cognito group add/remove.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

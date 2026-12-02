@@ -5,6 +5,6 @@ export const reserveListing = defineFunction({
   entry: "./handler.ts",
   // Stripe + EasyPost calls.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

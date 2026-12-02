@@ -5,6 +5,6 @@ export const sendPhoneOtp = defineFunction({
   entry: "./handler.ts",
   // SNS SMS send.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

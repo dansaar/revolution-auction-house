@@ -5,6 +5,6 @@ export const autoVerifyBuyer = defineFunction({
   entry: "./handler.ts",
   // Stripe session lookup + SNS.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

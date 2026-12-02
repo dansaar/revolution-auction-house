@@ -5,6 +5,6 @@ export const listGroupMembers = defineFunction({
   entry: "./handler.ts",
   // Cognito ListUsers (paginates).
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

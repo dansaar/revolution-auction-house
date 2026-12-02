@@ -5,6 +5,6 @@ export const logError = defineFunction({
   entry: "./handler.ts",
   // DynamoDB write only, but 3s leaves no headroom.
   timeoutSeconds: 15,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });

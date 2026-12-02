@@ -5,7 +5,7 @@ export const verifyPayment = defineFunction({
   entry: "./handler.ts",
   // Stripe payment verification.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
   environment: {
     STRIPE_SECRET_KEY: secret("STRIPE_SECRET_KEY"),

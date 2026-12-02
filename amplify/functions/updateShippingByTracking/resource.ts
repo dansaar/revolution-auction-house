@@ -5,6 +5,6 @@ export const updateShippingByTracking = defineFunction({
   entry: "./handler.ts",
   // EasyPost API call.
   timeoutSeconds: 30,
-  runtime: 22,
+  runtime: 24,
   resourceGroupName: "data",
 });
